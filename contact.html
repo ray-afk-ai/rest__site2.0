@@ -47,6 +47,37 @@
         >
           Private Events WhatsApp
         </a>
+<form id="wa-booking-form" class="booking-form">
+  <label>
+    Name
+    <input type="text" id="guest-name" placeholder="Your name" required>
+  </label>
+  <label>
+    Date
+    <input type="date" id="guest-date" required>
+  </label>
+  <label>
+    Time
+    <input type="time" id="guest-time" required>
+  </label>
+  <label>
+    Guests
+    <select id="guest-count">
+      <option value="1">1 guest</option>
+      <option value="2" selected>2 guests or a Couple</option>
+      <option value="3">3 guests</option>
+      <option value="4">4 guests</option>
+      <option value="5-to-10">5 to 10 guests</option>
+<option value="10+">10+ guests</option>
+    </select>
+  </label>
+  <label>
+    Special Request (optional)
+    <textarea id="guest-note" rows="3" placeholder="Outdoor table, birthday, allergies..."></textarea>
+  </label>
+  <button type="submit" class="btn btn-whatsapp">Send Request on WhatsApp</button>
+</form>
+
       </div>
     </section>
 
