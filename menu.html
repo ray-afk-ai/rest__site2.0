@@ -113,6 +113,28 @@
 </div>
       </article>
     </section>
+<section class="card cart-card" id="order-cart">
+  <h2>Your Order</h2>
+  <p id="cart-empty" class="muted">No items added yet. Tap &ldquo;+ Add&rdquo; on any dish above.</p>
+  <ul id="cart-items" class="cart-list"></ul>
+
+  <div class="cart-summary">
+    <strong>Total: <span id="cart-total">UGX 0</span></strong>
+    <button type="button" id="cart-clear" class="btn-link">Clear</button>
+  </div>
+
+  <div class="order-fields">
+    <input type="text" id="order-customer" placeholder="Your name (optional)">
+    <input type="text" id="order-location" placeholder="Delivery area or table # (optional)">
+  </div>
+
+  <div class="btn-row">
+    <button type="button" id="cart-whatsapp" class="btn btn-whatsapp" disabled>
+      Send Order on WhatsApp
+    </button>
+  </div>
+</section>
+
 
     <section class="card">
       <h2>Order or Ask About Allergens</h2>
