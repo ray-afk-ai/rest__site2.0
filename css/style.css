@@ -432,6 +432,48 @@ body::after {
   background: conic-gradient(from 0deg, #123b44, #2a6f5e, #5c2e16, #123b44);
   animation: orbDriftB 20s ease-in-out infinite alternate;
 }
+/* Smooth scrolling & nicer mobile taps */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Keep the 85px blurred orbs silky on mobile GPUs */
+body::before,
+body::after {
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+/* Tactile hover & press feedback */
+.btn,
+.btn-add,
+.filter-btn,
+.qty-btn {
+  transition: transform 0.16s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:active,
+.btn-add:active,
+.filter-btn:active,
+.qty-btn:active {
+  transform: scale(0.97);
+}
+
+/* Smooth hover zoom on card images */
+.card img {
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover img {
+  transform: scale(1.03);
+}
+
 .brand {
   font-size: 1.2rem;
   font-weight: 800;
@@ -447,3 +489,4 @@ body::after {
   color: #f8f3ec;
 }
 }
+
